@@ -55,6 +55,28 @@ algorithm selection, state modeling, and search optimization.
 
 ---
 
+## 2026
+
+Worked through all 12 Advent of Code days using **Python** (third year).
+
+This year leaned heavily on mathematical modeling and on search problems whose naive state space was far too large to
+explore directly, applying a mix of:
+- brute force
+- simulation
+- greedy algorithms
+- heuristic search and backtracking
+- graph algorithms (BFS, A*, Dijkstra)
+- dynamic programming
+- linear algebra and range reasoning
+
+I used AI assistance on a few of the harder later days to find the key insight, such as solving a system of equations
+instead of following rules one at a time, and building distances level by level for a map too large to construct.
+
+📁 **[2026 Solutions](2026/)**  
+📄 **[Algorithm breakdown for 2026](2026/README.md)**
+
+---
+
 *This repository serves both as a personal learning log and as a reference for algorithmic problem-solving patterns.*
 
 ---
